@@ -1,0 +1,10 @@
+/* styles/book.css */
+
+.book {
+  width: 100%;
+  aspect-ratio: 3 / 4.5;
+  max-height: 80vh;
+
+  position: relative;
+  perspective: 1600px;
+}
